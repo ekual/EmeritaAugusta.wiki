@@ -1,0 +1,13 @@
+Welcome to the EmeritaAugusta wiki!
+
+HOW TO?
+
+BASIC GAME
+
+LOAD
+|- PRINT
+|- PLAN MAP ACTIONS CONVERSATION GAMES
+|- PERSONAJE
+|_ IF LOAD 8 EVERY THING)
+ 
+PLAY
